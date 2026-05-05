@@ -1,0 +1,358 @@
+/* --- Base Styles --- */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #fafafa;
+  color: #333;
+  transition: background 0.3s ease, color 0.3s ease;
+  line-height: 1.6;
+}
+
+header, footer {
+  background: linear-gradient(90deg, #222, #444);
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.main-nav {
+  margin-top: 0.5rem;
+}
+
+.main-nav a {
+  margin: 0 1rem;
+  color: #f0f0f0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.main-nav a:hover {
+  color: #ffd700;
+}
+
+.container {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* --- Audio Player Styles --- */
+.player {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 1rem auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.player .btn {
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.player .btn:hover {
+  background: #005fa3;
+}
+
+.player input[type="range"] {
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+.volume-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* --- Gallery Styles --- */
+.gallery {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 250px;
+  border-radius: 8px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.gallery img.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+/* --- Dark Mode --- */
+body.dark {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark header,
+body.dark footer {
+  background: #000;
+  color: #ddd;
+}
+
+body.dark .player {
+  background: #1e1e1e;
+  border-color: #333;
+}
+
+body.dark .player .btn {
+  background: #ffd700;
+  color: #000;
+}
+
+body.dark .gallery img {
+  box-shadow: 0 4px 12px rgba(255,255,255,0.1);
+}
+
+/* --- Dark Mode Toggle Button --- */
+#dark-toggle {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #444;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s, color 0.3s;
+}
+
+#dark-toggle:hover {
+  background: #666;
+}
+
+body.dark #dark-toggle {
+  background: #ddd;
+  color: #000;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  .gallery img {
+    width: 100%;
+    max-width: 300px;
+  }
+  .player {
+    width: 100%;
+  }
+}
+/* --- Base Styles --- */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #fafafa;
+  color: #333;
+  transition: background 0.3s ease, color 0.3s ease;
+  line-height: 1.6;
+}
+
+header, footer {
+  background: linear-gradient(90deg, #222, #444);
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.main-nav {
+  margin-top: 0.5rem;
+}
+
+.main-nav a {
+  margin: 0 1rem;
+  color: #f0f0f0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.main-nav a:hover {
+  color: #ffd700;
+}
+
+.container {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* --- Audio Player Styles --- */
+.player {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 1rem auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.player .btn {
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.player .btn:hover {
+  background: #005fa3;
+}
+
+.player input[type="range"] {
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+.volume-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* --- Gallery Styles --- */
+.gallery {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 250px;
+  border-radius: 8px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.gallery img.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+/* --- Dark Mode --- */
+body.dark {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark header,
+body.dark footer {
+  background: #000;
+  color: #ddd;
+}
+
+body.dark .player {
+  background: #1e1e1e;
+  border-color: #333;
+}
+
+body.dark .player .btn {
+  background: #ffd700;
+  color: #000;
+}
+
+body.dark .gallery img {
+  box-shadow: 0 4px 12px rgba(255,255,255,0.1);
+}
+
+/* --- Dark Mode Toggle Button --- */
+#dark-toggle {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #444;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s, color 0.3s;
+}
+
+#dark-toggle:hover {
+  background: #666;
+}
+
+body.dark #dark-toggle {
+  background: #ddd;
+  color: #000;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  .gallery img {
+    width: 100%;
+    max-width: 300px;
+  }
+  .player {
+    width: 100%;
+  }
+}
+/* Progress bar custom */
+#seek {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  outline: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#seek::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #ee0979;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+#seek::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+#seek::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #ee0979;
+  cursor: pointer;
+}

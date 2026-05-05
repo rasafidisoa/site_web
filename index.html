@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Somambisamby - Portfolio Malagasy Music</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Lightbox2 CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🎶 Somambisamby - Portfolio Malagasy Music</h1>
+    <nav class="main-nav">
+      <a href="#tantara">Tantara</a>
+      <a href="#influence">Mahaleo</a>
+      <a href="#mihainoa">Mihainoa</a>
+      <a href="#gallery">Sary</a>
+    </nav>
+    <!-- Dark mode toggle -->
+    <button id="dark-toggle">🌙 Dark Mode</button>
+  </header>
+
+  <div class="container">
+    <section id="tantara">
+      <h2>📖 Tantaran’ilay Hira</h2>
+      <p>Ny “Somambisamby” dia hira mampita hafatra momba ny fiainana sy ny tanàna tsy hay hadinoina. 
+      Manambatra tononkira manintona sy feo nentim-paharazana, mitondra ny “Mahaleo spirit” amin’ny taranaka vaovao.</p>
+    </section>
+
+    <section id="influence">
+      <h2>🎼 Mahaleo Influence</h2>
+      <p>Ny valiha sy kabosy dia zavamaneno fototra amin’ny mozika Malagasy. 
+      Ny feony manify sy lalina dia manome endrika manokana amin’ny hira, mampifandray ny taranaka amin’ny lova ara-kolontsaina.</p>
+    </section>
+
+    <section id="mihainoa">
+      <h2>🎧 Mihainoa</h2>
+      <div class="player">
+        <audio id="somambisamby-audio" controls>
+          <source src="MAMY NY MODY MAHALEO(MP3_160K).mp3" type="audio/mpeg">
+          Browser-nao tsy manohana audio player.
+        </audio>
+
+        <button id="play-pause" class="btn">▶ Play</button>
+        <input id="seek" type="range" min="0" max="100" value="0">
+        <span id="time">00:00 / 00:00</span>
+
+        <label class="volume-label">
+          Volume
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="0.8">
+        </label>
+      </div>
+    </section>
+
+    <!-- Gallery tokana miaraka amin'ny Lightbox -->
+    <section id="gallery" class="gallery">
+      <a href="valiha.jpg" data-lightbox="somambisamby" data-title="Valiha Malagasy">
+        <img src="valiha.jpg" alt="Valiha Malagasy - zavamaneno nentim-paharazana">
+      </a>
+      <a href="kabosy.jpg" data-lightbox="somambisamby" data-title="Kabosy Malagasy">
+        <img src="kabosy.jpg" alt="Kabosy Malagasy - gitara nentim-paharazana">
+      </a>
+      <a href="mahaleo_band (2).jpg" data-lightbox="somambisamby" data-title="Mahaleo Band">
+        <img src="mahaleo_band (2).jpg" alt="Sary Mahaleo sy mozika Malagasy">
+      </a>
+    </section>
+  </div>
+
+  <footer>
+    © 2026 Somambisamby Portfolio - Malagasy Music Heritage
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- Lightbox2 JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+</body>
+</html>
